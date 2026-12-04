@@ -15,3 +15,4 @@ Today, I learned _HTTP & HTTPS-[2]_
    - 403
    - 404
    - 500
+4. Understand headers, body & Query parameters

@@ -9,3 +9,5 @@ Today, I learned _Computer and Web Fundamentals_
 7. DNS resolution chain (browser cache → OS cache → DNS server)
 
 
+Resources I used:
+- [What happens when you type a URL into your browser?](https://aws.amazon.com/blogs/mobile/what-happens-when-you-type-a-url-into-your-browser/)

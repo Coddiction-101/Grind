@@ -13,6 +13,7 @@ Resources I used:
 - [What happens when you type a URL into your browser?](https://aws.amazon.com/blogs/mobile/what-happens-when-you-type-a-url-into-your-browser/)
 - [What Is An IP Address? How Does It Work?](https://www.fortinet.com/resources/cyberglossary/what-is-ip-address)
 - [What Is DNS (Domain Name System)?](https://www.fortinet.com/resources/cyberglossary/what-is-dns)
-- [What's Domain Name](https://mailchimp.com/marketing-glossary/domain-name/)
+- [What's a Domain Name](https://mailchimp.com/marketing-glossary/domain-name/)
+- [What are Routers](https://www.cloudflare.com/learning/network-layer/what-is-a-router/)
 - [Understanding Packets](https://www.cloudflare.com/learning/network-layer/what-is-a-packet/)
 - [Understanding Client-Server Model](https://www.geeksforgeeks.org/system-design/client-server-model/)

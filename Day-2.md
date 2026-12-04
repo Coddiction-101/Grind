@@ -18,6 +18,7 @@ Today, I learned _HTTP & HTTPS-[2]_
 4. Understand headers, body & Query parameters
 5. Unveil what tf HTTPS is and why it matters along the way i explore two things - TLS/SSL
 6. Get the overview of REST Principals
+7. [REST Principals](https://medium.com/@dmosyan/rest-design-principals-for-api-development-0d62d9948b7d)
 
 
 Resources I Used

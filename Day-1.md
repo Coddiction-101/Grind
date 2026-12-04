@@ -1,7 +1,7 @@
 Today, I learned _Computer and Web Fundamentals_
 
 1. How the Internet works
-2. Client-server model
+2. Client-server model ```The difference between a server and a client```
 3. Ports and protocols (TCP/UDP)
 4. What happens when you type a URL in a browser
 5. IP addresses, DNS, and domain names

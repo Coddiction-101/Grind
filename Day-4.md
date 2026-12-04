@@ -10,3 +10,4 @@ Today, I learned _Git and Github-[4]_
 
 Resources I used
 - [Git for Noobs](https://github.com/ahmedgulabkhan/git-for-noobs)
+- [Understanding Version Contol and Its Importance](https://unity.com/glossary/version-control)

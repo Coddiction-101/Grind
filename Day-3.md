@@ -7,4 +7,5 @@ Today, I learned _Browser Developer Tools-[3]_
 5. Sources panel (debug JavaScript)
 6. Application panel (cookies, localStorage)
 
-
+Resources I Used
+- [The hidden chrome performance tools](https://www.youtube.com/watch?v=8cshn2IIkbY)

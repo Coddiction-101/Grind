@@ -1,2 +1,2 @@
 # Grind
-Day 1 of learning software development until i get a job
+**Day 1 of learning _Software Developer_ until i get a job**

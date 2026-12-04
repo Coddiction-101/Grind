@@ -13,3 +13,4 @@ Resources I used:
 - [What happens when you type a URL into your browser?](https://aws.amazon.com/blogs/mobile/what-happens-when-you-type-a-url-into-your-browser/)
 - [What Is An IP Address? How Does It Work?](https://www.fortinet.com/resources/cyberglossary/what-is-ip-address)
 - [What Is DNS (Domain Name System)?](https://www.fortinet.com/resources/cyberglossary/what-is-dns)
+- [What's Domain Name](https://mailchimp.com/marketing-glossary/domain-name/)

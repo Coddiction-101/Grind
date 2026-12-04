@@ -9,3 +9,4 @@ Today, I learned _Browser Developer Tools-[3]_
 
 Resources I Used
 - [The hidden chrome performance tools](https://www.youtube.com/watch?v=8cshn2IIkbY)
+- [Chrome Developer Tools: What They Are and How to Use Them](https://devhunt.org/blog/unlock-chromes-built-in-dev-tools-to-boost-productivity)

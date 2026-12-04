@@ -4,4 +4,4 @@ Today, I learned _Git and Github-[4]_
 2. git init, git add, git commit, git push, git pull
 3. Branching: git branch, git checkout, git merge
 4. Pull Requests and code review workflow
-
+5. Writing good commit messages (Conventional Commits format)

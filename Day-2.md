@@ -18,3 +18,7 @@ Today, I learned _HTTP & HTTPS-[2]_
 4. Understand headers, body & Query parameters
 5. Unveil what tf HTTPS is and why it matters along the way i explore two things - TLS/SSL
 6. Get the overview of REST Principals
+
+
+Resources I Used
+- [HTTP Explained: Request-Response Cycle, Methods and Status Codes](https://mhcognition.com/blogs/invisible-http-handshake-internet)

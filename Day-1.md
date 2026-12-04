@@ -1,4 +1,4 @@
-Today, I learned _Computer and Web Fundamentals_
+Today, I learned _Computer and Web Fundamentals-[1]_
 
 1. How the Internet works
 2. Client-server model ```The difference between a server and a client```

@@ -10,6 +10,7 @@ Today, I learned _Git and Github-[4]_
 
 Resources I used
 - [Git for Noobs](https://github.com/ahmedgulabkhan/git-for-noobs)
-- [Understanding Version Contol and Its Importance](https://unity.com/glossary/version-control)
+- [GitHub for Noobs](https://blog.github.com/developer-skills/github/github-for-beginners-your-roadmap-to-mastering-the-github-essentials/)
+- [Understanding Version Control and Its Importance](https://unity.com/glossary/version-control)
 - [Understanding .gitignore file](https://upsun.com/blog/what-is-gitignore-file/)
 - [Git Cheatsheet](https://quickref.me/git.html)

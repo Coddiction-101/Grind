@@ -5,4 +5,5 @@ Today, I learned _Git and Github-[4]_
 3. Branching: git branch, git checkout, git merge
 4. Pull Requests and code review workflow
 5. Writing good commit messages (Conventional Commits format)
-6. .gitignore files
+6. GitHub profile: README, pinned repos, green squares
+7. .gitignore files

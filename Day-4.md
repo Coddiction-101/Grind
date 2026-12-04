@@ -7,3 +7,6 @@ Today, I learned _Git and Github-[4]_
 5. Writing good commit messages (Conventional Commits format)
 6. GitHub profile: README, pinned repos, green squares
 7. .gitignore files
+
+Resources I used
+- [Git for Noobs](https://github.com/ahmedgulabkhan/git-for-noobs)

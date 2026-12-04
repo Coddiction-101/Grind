@@ -6,7 +6,7 @@ Today, I learned _Git and Github-[4]_
 4. Pull Requests and code review workflow
 5. Writing good commit messages (Conventional Commits format)
 6. GitHub profile: README, pinned repos, green squares
-7. .gitignore files
+7. .gitignore files overview
 
 Resources I used
 - [Git for Noobs](https://github.com/ahmedgulabkhan/git-for-noobs)

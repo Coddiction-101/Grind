@@ -22,4 +22,5 @@ Today, I learned _HTTP & HTTPS-[2]_
 
 Resources I Used
 - [HTTP Explained: Request-Response Cycle, Methods and Status Codes](https://mhcognition.com/blogs/invisible-http-handshake-internet)
+- [Secure Socket Layer (SSL) vs. Transport Layer Security (TLS)](https://www.geeksforgeeks.org/computer-networks/difference-between-secure-socket-layer-ssl-and-transport-layer-security-tls/)
 - [Understanding Query Params, Headers, and Body Params in FastAPI: When to Use Each](https://www.oneloop.ai/blog/understanding-query-params-headers-and-body-params-in-fastapi-when-to-use-each)

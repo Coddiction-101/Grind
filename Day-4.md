@@ -12,3 +12,4 @@ Resources I used
 - [Git for Noobs](https://github.com/ahmedgulabkhan/git-for-noobs)
 - [Understanding Version Contol and Its Importance](https://unity.com/glossary/version-control)
 - [Understanding .gitignore file](https://upsun.com/blog/what-is-gitignore-file/)
+- [Git Cheatsheet](https://quickref.me/git.html)

@@ -11,3 +11,4 @@ Today, I learned _Computer and Web Fundamentals_
 
 Resources I used:
 - [What happens when you type a URL into your browser?](https://aws.amazon.com/blogs/mobile/what-happens-when-you-type-a-url-into-your-browser/)
+- [What Is An IP Address? How Does It Work?](https://www.fortinet.com/resources/cyberglossary/what-is-ip-address)

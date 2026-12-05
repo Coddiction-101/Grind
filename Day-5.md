@@ -11,6 +11,7 @@ Today, I learned HTML concepts
 
 Resources I used
 - https://www.freecodecamp.org/news/html-tables-table-tutorial-with-css-example-code/
+- https://www.freecodecamp.org/news/meta-tag-in-html-what-is-metadata-and-meta-description-example/
 - https://geeksui.codescandy.com/geeks/docs/advance-forms.html
 - https://www.w3schools.com/html/html_forms.asp
 - https://formspree.io/library/html/

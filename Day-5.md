@@ -9,3 +9,5 @@ Today, I learned HTML concepts
 - HTML attributes: `id`, `class`, `href`, `src`, `alt`, `type`
 - Meta tags and SEO basics
 
+Resources I used
+- https://formspree.io/library/html/

@@ -11,4 +11,5 @@ Today, I learned HTML concepts
 
 Resources I used
 - https://geeksui.codescandy.com/geeks/docs/advance-forms.html
+- https://www.w3schools.com/html/html_forms.asp
 - https://formspree.io/library/html/

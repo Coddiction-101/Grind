@@ -1,5 +1,11 @@
 Today, I learned HTML concepts
 
-1. Document structure (<!DOCTYPE>, <html>, <head>, <body>)
-2. Semantic HTML: <header>, <nav>, <main>, <section>, <article>, <footer>, <aside>
+- Document structure (`<!DOCTYPE>`, `<html>`, `<head>`, `<body>`)
+- Semantic HTML: `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`, `<aside>`
+- Text elements: headings, paragraphs, lists, links
+- Forms: `<form>`, `<input>`, `<select>`, `<textarea>`, `<button>`
+- Media: `<img>`, `<video>`, `<audio>`
+- Tables (for tabular data, not layout)
+- HTML attributes: `id`, `class`, `href`, `src`, `alt`, `type`
+- Meta tags and SEO basics
 

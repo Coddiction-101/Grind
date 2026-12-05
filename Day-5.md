@@ -10,6 +10,7 @@ Today, I learned HTML concepts
 - Meta tags and SEO basics
 
 Resources I used
+- https://www.freecodecamp.org/news/html-tables-table-tutorial-with-css-example-code/
 - https://geeksui.codescandy.com/geeks/docs/advance-forms.html
 - https://www.w3schools.com/html/html_forms.asp
 - https://formspree.io/library/html/

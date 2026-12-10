@@ -9,3 +9,4 @@ Today, I dived deep into HTML Forms
    - autocomplete
 2. Input Types
    - text, password, email, number
+   - tel, url,search

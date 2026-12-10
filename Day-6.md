@@ -12,3 +12,4 @@ Today, I dived deep into HTML Forms
    - tel, url,search
    - date, time, datetime-local
    - radio, checkbox
+   - file, hidden, color, range

@@ -42,3 +42,11 @@ Today, I dived deep into HTML Forms
    - pattern validation
    - Min.Max Validation
    - HTML5 Built-in validation
+6. Form Submission
+   - GET vs POST
+   - form data submission
+   - name & value
+   - query parameters
+   - url encoding
+   - multipart/form-data
+   - file submission

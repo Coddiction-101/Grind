@@ -21,3 +21,4 @@ Today, I dived deep into HTML Forms
    - autofocus, autocomplete
    - minlength, maxlength
    - min, max, step
+   - pattern, multiple

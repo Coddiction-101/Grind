@@ -5,4 +5,5 @@ Today, I dived deep into HTML Forms
    - action
    - method (GET, POST)
    - enctype
+   - target
    

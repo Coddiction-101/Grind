@@ -3,4 +3,5 @@ Today, I dived deep into HTML Forms
 1. Form Basics
    - < form >
    - action
+   - method (GET, POST)
    

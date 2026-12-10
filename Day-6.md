@@ -23,3 +23,5 @@ Today, I dived deep into HTML Forms
    - min, max, step
    - pattern, multiple
    - checked, accept
+4. Form Elements
+   - label

@@ -19,3 +19,4 @@ Today, I dived deep into HTML Forms
    - name, value, placeholder
    - required, readonly, disabled
    - autofocus, autocomplete
+   - minlength, maxlength

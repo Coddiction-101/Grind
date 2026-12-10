@@ -8,4 +8,4 @@ Today, I dived deep into HTML Forms
    - target
    - autocomplete
 2. Input Types
-   - 
+   - text, password, email, number

@@ -17,3 +17,4 @@ Today, I dived deep into HTML Forms
    - month, week
 3. Input Attributes
    - name, value, placeholder
+   - required, readonly, disabled

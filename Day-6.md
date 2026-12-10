@@ -22,3 +22,4 @@ Today, I dived deep into HTML Forms
    - minlength, maxlength
    - min, max, step
    - pattern, multiple
+   - checked, accept

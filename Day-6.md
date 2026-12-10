@@ -20,3 +20,4 @@ Today, I dived deep into HTML Forms
    - required, readonly, disabled
    - autofocus, autocomplete
    - minlength, maxlength
+   - min, max, step

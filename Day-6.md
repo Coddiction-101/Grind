@@ -10,3 +10,5 @@ Today, I dived deep into HTML Forms
 2. Input Types
    - text, password, email, number
    - tel, url,search
+   - date, time, datetime-local
+   

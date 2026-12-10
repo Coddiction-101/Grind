@@ -4,4 +4,5 @@ Today, I dived deep into HTML Forms
    - < form >
    - action
    - method (GET, POST)
+   - enctype
    

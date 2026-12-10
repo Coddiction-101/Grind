@@ -1,4 +1,4 @@
-# Today, I dived deep into _CSS Selectors_
+# Today, I learned about _CSS Selectors_
 
 ### 1. Selector Fundamentals
 - What are CSS selectors?

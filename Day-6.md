@@ -7,3 +7,5 @@ Today, I dived deep into HTML Forms
    - enctype
    - target
    - autocomplete
+2. Input Types
+   - 

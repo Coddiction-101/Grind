@@ -6,4 +6,4 @@ Today, I dived deep into HTML Forms
    - method (GET, POST)
    - enctype
    - target
-   
+   - autocomplete

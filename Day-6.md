@@ -13,3 +13,4 @@ Today, I dived deep into HTML Forms
    - date, time, datetime-local
    - radio, checkbox
    - file, hidden, color, range
+   - submit, reset, button

@@ -25,3 +25,12 @@ Today, I dived deep into HTML Forms
    - checked, accept
 4. Form Elements
    - label
+   - textarea
+   - select
+   - option
+   - optgroup
+   - button
+   - fieldset
+   - legend
+   - datalist
+   - output

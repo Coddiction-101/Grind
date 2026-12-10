@@ -58,3 +58,12 @@ Today, I dived deep into HTML Forms
    - keyboard navigation
    - semantic form structure
    - nested field grouping
+
+8. Practiced Projects
+   - Login Form
+   - Registration Form
+   - Contact Form
+   - Feedback Form
+   - Job Application Form
+   - Survey Form
+   - Search Form

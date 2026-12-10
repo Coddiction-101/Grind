@@ -50,3 +50,11 @@ Today, I dived deep into HTML Forms
    - url encoding
    - multipart/form-data
    - file submission
+7. Advanced Concepts
+   - radio button grouping
+   - checkbox grouping
+   - multiple file uploads
+   - form accessibility
+   - keyboard navigation
+   - semantic form structure
+   - nested field grouping

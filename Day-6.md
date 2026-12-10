@@ -15,3 +15,5 @@ Today, I dived deep into HTML Forms
    - file, hidden, color, range
    - submit, reset, button
    - month, week
+3. Input Attributes
+   - name, value, placeholder

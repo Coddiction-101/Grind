@@ -34,3 +34,11 @@ Today, I dived deep into HTML Forms
    - legend
    - datalist
    - output
+5. Form Validation
+   - required field validation
+   - email validation
+   - number validation
+   - length validation
+   - pattern validation
+   - Min.Max Validation
+   - HTML5 Built-in validation

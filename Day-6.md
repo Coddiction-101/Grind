@@ -18,3 +18,4 @@ Today, I dived deep into HTML Forms
 3. Input Attributes
    - name, value, placeholder
    - required, readonly, disabled
+   - autofocus, autocomplete
